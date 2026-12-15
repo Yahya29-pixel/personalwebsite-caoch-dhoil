@@ -29,17 +29,18 @@ export function Navbar() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-between gap-4">
-        {/* Zone 1: Brand Wordmark */}
+        {/* Zone 1: Official Wildshark Logo & Brand Wordmark */}
         <a
           href="#hero"
-          className="flex items-center gap-2.5 shrink-0 group focus:outline-none"
+          className="flex items-center gap-3 shrink-0 group focus:outline-none"
           aria-label="Wildshark Muaythai Home"
         >
-          <span className="w-8 h-8 bg-[#E52535] flex items-center justify-center skew-x-[-10deg] transition-transform duration-200 group-hover:scale-105">
-            <span className="font-display font-bold text-white text-lg skew-x-[10deg] tracking-tight">
-              W
-            </span>
-          </span>
+          <img
+            src="/assets/portfolio/wildshark-logo.png"
+            alt="Logo Wildshark Muaythai"
+            className="h-10 sm:h-12 w-auto object-contain transition-transform duration-200 group-hover:scale-105 drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)]"
+            referrerPolicy="no-referrer"
+          />
           <span className="font-display font-bold tracking-wider uppercase text-lg sm:text-xl text-white whitespace-nowrap">
             WILDSHARK <span className="text-[#E52535]">MUAYTHAI</span>
           </span>

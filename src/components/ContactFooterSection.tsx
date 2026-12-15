@@ -68,13 +68,22 @@ export function ContactFooterSection() {
       <footer className="bg-[#091626] text-white border-t border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-8 pb-8 border-b border-white/10">
-            <div className="space-y-2">
-              <p className="font-display text-3xl font-bold uppercase tracking-wider text-white">
-                WILDSHARK <span className="text-[#E52535]">MUAYTHAI</span>
-              </p>
-              <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.2em] text-white/75">
-                &ldquo;TRAIN HARD. FIGHT SMART. LIVE STRONG.&rdquo;
-              </p>
+            <div className="flex items-center gap-4">
+              <img
+                src="/assets/portfolio/wildshark-logo.png"
+                alt="Logo Wildshark Muaythai"
+                loading="lazy"
+                referrerPolicy="no-referrer"
+                className="h-14 w-auto object-contain shrink-0"
+              />
+              <div className="space-y-1.5">
+                <p className="font-display text-3xl font-bold uppercase tracking-wider text-white leading-none">
+                  WILDSHARK <span className="text-[#E52535]">MUAYTHAI</span>
+                </p>
+                <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.2em] text-white/75">
+                  &ldquo;TRAIN HARD. FIGHT SMART. LIVE STRONG.&rdquo;
+                </p>
+              </div>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-6 text-sm">
