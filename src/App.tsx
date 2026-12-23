@@ -12,9 +12,11 @@ import { PromotionalCtaSection } from './components/PromotionalCtaSection';
 import { ContactFooterSection } from './components/ContactFooterSection';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 import { LightboxModal, LightboxItem } from './components/LightboxModal';
+import { IntroVideoOverlay } from './components/IntroVideoOverlay';
 import { CERTIFICATIONS, MERCH_VARIANTS, GalleryPhotoItem } from './data/portfolioData';
 
 export function App() {
+  const [showIntro, setShowIntro] = useState(true);
   const [lightboxItems, setLightboxItems] = useState<LightboxItem[]>([]);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
@@ -58,8 +60,19 @@ export function App() {
     setLightboxIndex(null);
   }, []);
 
+  const handleFinishIntro = useCallback(() => {
+    setShowIntro(false);
+  }, []);
+
   return (
     <div className="min-h-screen bg-white text-[#111111]">
+      {showIntro && (
+        <IntroVideoOverlay
+          src="/assets/aistudio/Wildmuaythai_63c9d01e.mp4"
+          onFinish={handleFinishIntro}
+        />
+      )}
+
       <Navbar />
 
       <main>
