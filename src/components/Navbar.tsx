@@ -8,6 +8,7 @@ const NAV_LINKS = [
   { label: 'Experience', href: '#experience' },
   { label: 'Certified', href: '#certification' },
   { label: 'Gallery', href: '#gallery' },
+  { label: 'Merch', href: '#merch' },
 ];
 
 export function Navbar() {

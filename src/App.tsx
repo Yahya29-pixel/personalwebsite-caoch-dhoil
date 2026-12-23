@@ -7,11 +7,12 @@ import { PricingSection } from './components/PricingSection';
 import { ExperienceSection } from './components/ExperienceSection';
 import { CertificationsSection } from './components/CertificationsSection';
 import { GallerySection } from './components/GallerySection';
+import { MerchSection } from './components/MerchSection';
 import { PromotionalCtaSection } from './components/PromotionalCtaSection';
 import { ContactFooterSection } from './components/ContactFooterSection';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 import { LightboxModal, LightboxItem } from './components/LightboxModal';
-import { CERTIFICATIONS, GalleryPhotoItem } from './data/portfolioData';
+import { CERTIFICATIONS, MERCH_VARIANTS, GalleryPhotoItem } from './data/portfolioData';
 
 export function App() {
   const [lightboxItems, setLightboxItems] = useState<LightboxItem[]>([]);
@@ -42,6 +43,17 @@ export function App() {
     []
   );
 
+  const handleOpenMerch = useCallback((index: number) => {
+    const items: LightboxItem[] = MERCH_VARIANTS.map((variant) => ({
+      image: variant.image,
+      title: variant.name,
+      subtitle: 'Rp139.000 · Cotton 24s',
+      meta: 'Size S–5XL · Pre-Order 7–14 Hari',
+    }));
+    setLightboxItems(items);
+    setLightboxIndex(index);
+  }, []);
+
   const handleCloseLightbox = useCallback(() => {
     setLightboxIndex(null);
   }, []);
@@ -58,6 +70,7 @@ export function App() {
         <ExperienceSection />
         <CertificationsSection onSelectCert={handleOpenCert} />
         <GallerySection onSelectPhoto={handleOpenGallery} />
+        <MerchSection onSelectImage={handleOpenMerch} />
         <PromotionalCtaSection />
         <ContactFooterSection />
       </main>

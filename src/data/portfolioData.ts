@@ -299,3 +299,34 @@ export const GALLERY_PHOTOS: GalleryPhotoItem[] = [
     image: '/assets/portfolio/gallery/private-youth.jpg',
   },
 ];
+
+export interface MerchVariant {
+  id: string;
+  name: string;
+  colorName: string;
+  swatchHex: string;
+  image: string;
+  alt: string;
+}
+
+export const MERCH_VARIANTS: MerchVariant[] = [
+  {
+    id: 'wildshark-tee-blue',
+    name: 'T-Shirt Wildshark – Royal Blue',
+    colorName: 'Royal Blue',
+    swatchHex: '#0A3DD9',
+    image: '/assets/aistudio/kaos_0806f44e.jfif',
+    alt: 'T-Shirt Wildshark warna Royal Blue tampak depan dan belakang',
+  },
+  {
+    id: 'wildshark-tee-maroon',
+    name: 'T-Shirt Wildshark – Maroon',
+    colorName: 'Maroon',
+    swatchHex: '#5A0817',
+    image: '/assets/aistudio/kaos_2_3592177b.jfif',
+    alt: 'T-Shirt Wildshark warna Maroon tampak depan dan belakang',
+  },
+];
+
+export const MERCH_SIZES = ['S', 'M', 'L', 'XL', '2XL', '3XL', '4XL', '5XL'] as const;
+
